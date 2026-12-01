@@ -1,0 +1,11 @@
+dimension,value,users,sessions,transactions,revenue_usd,conv_rate_pct
+total,all,270154,360129,4452,362165,1.24
+device,desktop,158917,208942,2560,208815,1.23
+device,mobile,109195,143185,1818,146768,1.27
+device,tablet,6250,8002,84,6582,1.05
+medium,organic,112358,122841,1246,104007,1.01
+medium,referral,55495,63524,992,83521,1.56
+medium,(none),75951,83459,970,79650,1.16
+medium,(data deleted),18204,22629,654,50461,2.89
+medium,<Other>,51038,52058,472,35470,0.91
+medium,cpc,15528,15618,133,9056,0.85
