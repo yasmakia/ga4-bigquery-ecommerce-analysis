@@ -40,20 +40,20 @@
 <text x="670" y="190" font-size="15" font-weight="700" fill="#111827">CA par medium (taux de conv.)</text>
 <text x="670" y="214" font-size="12" fill="#111827">organic</text>
 <rect x="670" y="220" width="190.0" height="18" rx="3" fill="#2a5db0"/>
-<text x="866,0" y="234" font-size="11" fill="#6b7280">104 007 $ · 1,01 %</text>
+<text x="866" y="234" font-size="11" fill="#6b7280">104 007 $ · 1,01 %</text>
 <text x="670" y="266" font-size="12" fill="#111827">referral</text>
 <rect x="670" y="272" width="152.6" height="18" rx="3" fill="#2a5db0"/>
-<text x="828,6" y="286" font-size="11" fill="#6b7280">83 521 $ · 1,56 %</text>
+<text x="828" y="286" font-size="11" fill="#6b7280">83 521 $ · 1,56 %</text>
 <text x="670" y="318" font-size="12" fill="#111827">(none)</text>
 <rect x="670" y="324" width="145.5" height="18" rx="3" fill="#2a5db0"/>
-<text x="821,5" y="338" font-size="11" fill="#6b7280">79 650 $ · 1,16 %</text>
+<text x="821" y="338" font-size="11" fill="#6b7280">79 650 $ · 1,16 %</text>
 <text x="670" y="370" font-size="12" fill="#111827">(data deleted)</text>
 <rect x="670" y="376" width="92.2" height="18" rx="3" fill="#2a5db0"/>
-<text x="768,2" y="390" font-size="11" fill="#6b7280">50 461 $ · 2,89 %</text>
+<text x="768" y="390" font-size="11" fill="#6b7280">50 461 $ · 2,89 %</text>
 <text x="670" y="422" font-size="12" fill="#111827">&lt;Other&gt;</text>
 <rect x="670" y="428" width="64.8" height="18" rx="3" fill="#2a5db0"/>
-<text x="740,8" y="442" font-size="11" fill="#6b7280">35 470 $ · 0,91 %</text>
+<text x="740" y="442" font-size="11" fill="#6b7280">35 470 $ · 0,91 %</text>
 <text x="670" y="474" font-size="12" fill="#111827">cpc</text>
 <rect x="670" y="480" width="16.5" height="18" rx="3" fill="#c2410c"/>
-<text x="692,5" y="494" font-size="11" fill="#6b7280">9 056 $ · 0,85 %</text>
+<text x="692" y="494" font-size="11" fill="#6b7280">9 056 $ · 0,85 %</text>
 </svg>
