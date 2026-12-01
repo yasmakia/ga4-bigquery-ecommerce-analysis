@@ -1,59 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" font-family="Helvetica,Arial,sans-serif"><rect width="1000" height="620" fill="#fff"/>
-<text x="40" y="44" font-size="22" font-weight="700" fill="#111827">Google Merchandise Store — GA4 (nov. 2020 – janv. 2021)</text>
-<text x="40" y="68" font-size="13" fill="#6b7280">Source : bigquery-public-data.ga4_obfuscated_sample_ecommerce · requêtes du dossier sql/</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" font-family="Helvetica,Arial,sans-serif">
+<rect width="1000" height="620" fill="#fff"/>
+<text x="40" y="44" font-size="22" font-weight="700" fill="#111827">Google Merchandise Store — GA4 (Nov 2020 – Jan 2021)</text>
+<text x="40" y="68" font-size="13" fill="#6b7280">Source: bigquery-public-data.ga4_obfuscated_sample_ecommerce · queries in sql/</text>
 <rect x="40" y="88" width="172" height="72" rx="8" fill="#f9fafb" stroke="#e5e7eb"/>
-<text x="54" y="113" font-size="12" fill="#6b7280">Utilisateurs</text>
-<text x="54" y="144" font-size="24" font-weight="700" fill="#111827">270 154</text>
+<text x="54" y="113" font-size="12" fill="#6b7280">Users</text>
+<text x="54" y="144" font-size="24" font-weight="700" fill="#111827">270,154</text>
 <rect x="226" y="88" width="172" height="72" rx="8" fill="#f9fafb" stroke="#e5e7eb"/>
 <text x="240" y="113" font-size="12" fill="#6b7280">Sessions</text>
-<text x="240" y="144" font-size="24" font-weight="700" fill="#111827">360 129</text>
+<text x="240" y="144" font-size="24" font-weight="700" fill="#111827">360,129</text>
 <rect x="412" y="88" width="172" height="72" rx="8" fill="#f9fafb" stroke="#e5e7eb"/>
-<text x="426" y="113" font-size="12" fill="#6b7280">Achats</text>
-<text x="426" y="144" font-size="24" font-weight="700" fill="#111827">4 452</text>
+<text x="426" y="113" font-size="12" fill="#6b7280">Purchases</text>
+<text x="426" y="144" font-size="24" font-weight="700" fill="#111827">4,452</text>
 <rect x="598" y="88" width="172" height="72" rx="8" fill="#f9fafb" stroke="#e5e7eb"/>
-<text x="612" y="113" font-size="12" fill="#6b7280">Chiffre d'affaires</text>
-<text x="612" y="144" font-size="24" font-weight="700" fill="#111827">362 165 $</text>
+<text x="612" y="113" font-size="12" fill="#6b7280">Revenue</text>
+<text x="612" y="144" font-size="24" font-weight="700" fill="#111827">$362,165</text>
 <rect x="784" y="88" width="172" height="72" rx="8" fill="#f9fafb" stroke="#e5e7eb"/>
-<text x="798" y="113" font-size="12" fill="#6b7280">Conversion</text>
-<text x="798" y="144" font-size="24" font-weight="700" fill="#111827">1,24 %</text>
-<text x="40" y="190" font-size="15" font-weight="700" fill="#111827">Sessions par jour</text>
+<text x="798" y="113" font-size="12" fill="#6b7280">Conversion rate</text>
+<text x="798" y="144" font-size="24" font-weight="700" fill="#111827">1.24%</text>
+<text x="40" y="190" font-size="15" font-weight="700" fill="#111827">Daily sessions</text>
 <line x1="70" x2="630" y1="540.0" y2="540.0" stroke="#e5e7eb"/>
 <text x="62" y="544.0" font-size="11" fill="#6b7280" text-anchor="end">0</text>
 <line x1="70" x2="630" y1="455.0" y2="455.0" stroke="#e5e7eb"/>
-<text x="62" y="459.0" font-size="11" fill="#6b7280" text-anchor="end">2 000</text>
+<text x="62" y="459.0" font-size="11" fill="#6b7280" text-anchor="end">2,000</text>
 <line x1="70" x2="630" y1="370.0" y2="370.0" stroke="#e5e7eb"/>
-<text x="62" y="374.0" font-size="11" fill="#6b7280" text-anchor="end">4 000</text>
+<text x="62" y="374.0" font-size="11" fill="#6b7280" text-anchor="end">4,000</text>
 <line x1="70" x2="630" y1="285.0" y2="285.0" stroke="#e5e7eb"/>
-<text x="62" y="289.0" font-size="11" fill="#6b7280" text-anchor="end">6 000</text>
+<text x="62" y="289.0" font-size="11" fill="#6b7280" text-anchor="end">6,000</text>
 <line x1="70" x2="630" y1="200.0" y2="200.0" stroke="#e5e7eb"/>
-<text x="62" y="204.0" font-size="11" fill="#6b7280" text-anchor="end">8 000</text>
+<text x="62" y="204.0" font-size="11" fill="#6b7280" text-anchor="end">8,000</text>
 <polyline points="70.0,428.4 76.2,381.4 82.3,312.4 88.5,355.4 94.6,376.5 100.8,398.4 106.9,443.0 113.1,447.8 119.2,400.5 125.4,377.0 131.5,377.6 137.7,382.7 143.8,397.8 150.0,439.3 156.2,445.9 162.3,389.5 168.5,366.6 174.6,364.3 180.8,361.6 186.9,364.0 193.1,404.1 199.2,425.7 205.4,371.4 211.5,351.3 217.7,343.7 223.8,361.9 230.0,370.6 236.2,395.7 242.3,401.4 248.5,344.8 254.6,327.5 260.8,335.4 266.9,319.0 273.1,339.2 279.2,390.8 285.4,398.1 291.5,307.9 297.7,217.5 303.8,272.7 310.0,284.5 316.2,301.3 322.3,363.9 328.5,382.3 334.6,323.0 340.8,295.2 346.9,304.5 353.1,312.4 359.2,334.2 365.4,387.2 371.5,399.9 377.7,369.3 383.8,376.5 390.0,393.5 396.2,420.8 402.3,427.5 408.5,426.2 414.6,426.1 420.8,397.3 426.9,393.8 433.1,403.4 439.2,428.3 445.4,441.8 451.5,423.8 457.7,421.4 463.8,396.6 470.0,349.0 476.2,284.9 482.3,341.6 488.5,358.7 494.6,401.1 500.8,412.3 506.9,371.8 513.1,339.0 519.2,345.5 525.4,354.1 531.5,372.5 537.7,404.7 543.8,412.9 550.0,386.3 556.2,361.9 562.3,335.2 568.5,340.4 574.6,365.7 580.8,406.4 586.9,413.5 593.1,373.4 599.2,365.8 605.4,344.2 611.5,360.3 617.7,378.5 623.8,416.4 630.0,418.9" fill="none" stroke="#2a5db0" stroke-width="2"/>
-<text x="70.0" y="558" font-size="11" fill="#6b7280" text-anchor="middle">1 nov.</text>
-<text x="254.6" y="558" font-size="11" fill="#6b7280" text-anchor="middle">1 déc.</text>
-<text x="445.4" y="558" font-size="11" fill="#6b7280" text-anchor="middle">1 janv.</text>
-<text x="630.0" y="558" font-size="11" fill="#6b7280" text-anchor="middle">31 janv.</text>
+<text x="70.0" y="558" font-size="11" fill="#6b7280" text-anchor="middle">Nov 1</text>
+<text x="254.6" y="558" font-size="11" fill="#6b7280" text-anchor="middle">Dec 1</text>
+<text x="445.4" y="558" font-size="11" fill="#6b7280" text-anchor="middle">Jan 1</text>
+<text x="630.0" y="558" font-size="11" fill="#6b7280" text-anchor="middle">Jan 31</text>
 <circle cx="297.7" cy="217.5" r="4" fill="#c2410c"/>
-<text x="297.7" y="207.5" font-size="11" font-weight="700" fill="#c2410c" text-anchor="middle">Pic : 8 déc. — 7 588</text>
+<text x="297.7" y="207.5" font-size="11" font-weight="700" fill="#c2410c" text-anchor="middle">Peak: Dec 8 — 7,588</text>
 <line x1="230.0" x2="230.0" y1="375.6" y2="488" stroke="#c2410c" stroke-dasharray="3 3"/>
 <circle cx="230.0" cy="370.6" r="4" fill="#c2410c"/>
-<text x="230.0" y="500.0" font-size="11" font-weight="700" fill="#c2410c" text-anchor="middle">Black Friday (27 nov.) — 3 985</text>
-<text x="670" y="190" font-size="15" font-weight="700" fill="#111827">CA par medium (taux de conv.)</text>
+<text x="230.0" y="500" font-size="11" font-weight="700" fill="#c2410c" text-anchor="middle">Black Friday (Nov 27) — 3,985</text>
+<text x="670" y="190" font-size="15" font-weight="700" fill="#111827">Revenue by medium (conversion rate)</text>
 <text x="670" y="214" font-size="12" fill="#111827">organic</text>
 <rect x="670" y="220" width="190.0" height="18" rx="3" fill="#2a5db0"/>
-<text x="866" y="234" font-size="11" fill="#6b7280">104 007 $ · 1,01 %</text>
+<text x="866" y="234" font-size="11" fill="#6b7280">$104,007 · 1.01%</text>
 <text x="670" y="266" font-size="12" fill="#111827">referral</text>
 <rect x="670" y="272" width="152.6" height="18" rx="3" fill="#2a5db0"/>
-<text x="828" y="286" font-size="11" fill="#6b7280">83 521 $ · 1,56 %</text>
+<text x="828" y="286" font-size="11" fill="#6b7280">$83,521 · 1.56%</text>
 <text x="670" y="318" font-size="12" fill="#111827">(none)</text>
 <rect x="670" y="324" width="145.5" height="18" rx="3" fill="#2a5db0"/>
-<text x="821" y="338" font-size="11" fill="#6b7280">79 650 $ · 1,16 %</text>
+<text x="821" y="338" font-size="11" fill="#6b7280">$79,650 · 1.16%</text>
 <text x="670" y="370" font-size="12" fill="#111827">(data deleted)</text>
 <rect x="670" y="376" width="92.2" height="18" rx="3" fill="#2a5db0"/>
-<text x="768" y="390" font-size="11" fill="#6b7280">50 461 $ · 2,89 %</text>
+<text x="768" y="390" font-size="11" fill="#6b7280">$50,461 · 2.89%</text>
 <text x="670" y="422" font-size="12" fill="#111827">&lt;Other&gt;</text>
 <rect x="670" y="428" width="64.8" height="18" rx="3" fill="#2a5db0"/>
-<text x="740" y="442" font-size="11" fill="#6b7280">35 470 $ · 0,91 %</text>
+<text x="740" y="442" font-size="11" fill="#6b7280">$35,470 · 0.91%</text>
 <text x="670" y="474" font-size="12" fill="#111827">cpc</text>
 <rect x="670" y="480" width="16.5" height="18" rx="3" fill="#c2410c"/>
-<text x="692" y="494" font-size="11" fill="#6b7280">9 056 $ · 0,85 %</text>
+<text x="692" y="494" font-size="11" fill="#6b7280">$9,056 · 0.85%</text>
 </svg>
