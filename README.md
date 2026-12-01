@@ -90,7 +90,7 @@ Les résultats bruts de chaque requête sont dans [`results/`](results) au forma
 
 ## 7. Dashboard
 
-Le visuel en haut de page est généré en Python à partir des résultats des requêtes. Une version interactive Looker Studio branchée sur les mêmes requêtes est en cours.
+Le visuel en haut de page est généré en Python à partir des résultats des requêtes. Une version interactive est disponible sur **[Looker Studio](https://lookerstudio.google.com/reporting/8b97f14d-5f21-4703-9d83-fb0d06cc8416)** : elle est branchée en direct sur BigQuery, avec des filtres par période, appareil et medium.
 
 ## 8. Utilisation de l'IA
 
