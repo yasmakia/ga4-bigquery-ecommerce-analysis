@@ -6,7 +6,7 @@
 ![GA4](https://img.shields.io/badge/GA4-export%20BigQuery-E37400?logo=googleanalytics&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-matplotlib-3776AB?logo=python&logoColor=white)
 
-![Dashboard](images/dashboard.png)
+![Dashboard](images/dashboard.svg)
 
 ## 1. Contexte
 
@@ -49,7 +49,7 @@ Les résultats bruts de chaque requête sont dans [`results/`](results) au forma
 
 ### ② La grosse fuite du funnel est l'ajout au panier, et le mobile convertit aussi bien que le desktop
 
-![Funnel](images/funnel.png)
+![Funnel](images/funnel.svg)
 
 | Étape | Utilisateurs | Passage à l'étape suivante |
 |---|---|---|
