@@ -165,4 +165,4 @@ J'ai utilisé l'IA (Claude) pour m'aider à structurer les requêtes et à rédi
 
 ---
 
-**Yasmine Makia** — Digital Product Owner & développeuse full stack · web, data, marketing.
+**Yasmine Makia** — Data Analyst & développeuse full stack · web, data, marketing.
