@@ -165,4 +165,4 @@ I used AI (Claude) to help structure the queries and write the analysis, then **
 
 ---
 
-**Yasmine Makia** — Digital Product Owner & full stack developer · web, data, marketing.
+**Yasmine Makia** — Data Analyst & full stack developer · web, data, marketing.
